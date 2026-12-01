@@ -31,7 +31,7 @@
 ## 🛠️ Technologies & Tools
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,java,python,spring,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,java,python,spring,git,github,vscode,figma" />
 </p>
 
 ## 📫 Connect With Me
