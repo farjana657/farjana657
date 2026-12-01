@@ -1,16 +1,38 @@
-## Hi there 👋
+<h1 align="center">Hi, I'm Farjana Akter 👋</h1>
 
-<!--
-**farjana657/farjana657** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">CSE Student | Aspiring Software Developer | Research Enthusiast</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+  🌱 Learning and Growing Every Day
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 👩‍💻 About Me
+
+- 🎓 Computer Science & Engineering Student at United International University
+- 🔬 Interested in AI Security and Retrieval-Augmented Generation (RAG)
+- 💻 Currently learning Java, HTML, CSS and Spring Boot
+- 🚀 Building projects and improving my development skills
+- 🌱 Always curious to learn new technologies
+
+## 🔬 Research Interests
+
+- Retrieval-Augmented Generation (RAG)
+- AI Security
+- Knowledge Base Poisoning
+- Multilingual NLP
+
+## 🛠️ Technologies I'm Learning
+
+- HTML
+- CSS
+- Java
+- JavaScript
+- Spring Boot
+- Git & GitHub
+
+## 📫 Connect With Me
+
+- GitHub: [@farjana657](https://github.com/farjana657)
+- LinkedIn:[Farjana Akter](https://www.linkedin.com/in/farjana-akter-393175377/)
