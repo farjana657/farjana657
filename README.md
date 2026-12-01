@@ -28,14 +28,11 @@
 - Knowledge Base Poisoning
 - Multilingual NLP
 
-## 🛠️ Technologies I'm Learning
+## 🛠️ Technologies & Tools
 
-- HTML
-- CSS
-- Java
-- JavaScript
-- Spring Boot
-- Git & GitHub
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,java,python,spring,git,github,vscode" />
+</p>
 
 ## 📫 Connect With Me
 
