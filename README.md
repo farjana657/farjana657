@@ -1,9 +1,9 @@
 <h1 align="center">Hi, I'm Farjana Akter 👋</h1>
 
-<h3 align="center">CSE Student | Aspiring Software Developer | Research Enthusiast</h3>
+<h3 align="center">CSE Undergraduate | AI Security & RAG Research Enthusiast</h3>
 
 <p align="center">
-  🌱 Learning and Growing Every Day
+  🌱 Exploring AI Security, Multilingual RAG, and Trustworthy AI Systems.
 </p>
 
 ---
