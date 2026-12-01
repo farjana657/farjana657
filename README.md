@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="farjana-runner.svg" width="100%" alt="Farjana Akter animated banner"/>
+</p>
+
+
 <h1 align="center">Hi, I'm Farjana Akter 👋</h1>
 
 <h3 align="center">CSE Undergraduate | AI Security & RAG Research Enthusiast</h3>
